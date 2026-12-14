@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">S</div>
+            <h2>Smart<span>School</span></h2>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="#" class="active">▦ Dashboard</a>
+            <a href="#">♙ Students</a>
+            <a href="#">♟ Teachers</a>
+            <a href="#">▤ Classes</a>
+            <a href="#">▣ Subjects</a>
+            <a href="#">◷ Attendance</a>
+            <a href="#">▤ Examinations</a>
+            <a href="#">▧ Results</a>
+            <a href="#">♧ Fees & Payments</a>
+        </nav>
+
+        <p class="menu-title">MANAGEMENT</p>
+
+        <nav>
+            <a href="#">⚙ Settings</a>
+            <a href="#">ⓘ Help & Support</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">AD</div>
+            <div>
+                <h4>Admin User</h4>
+                <p>Administrator</p>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome back! Here's what's happening today.</p>
+            </div>
+
+            <div class="top-actions">
+                <button class="notification">♧</button>
+
+                <div class="profile">
+                    <div class="profile-avatar">AD</div>
+                    <div>
+                        <h4>Admin User</h4>
+                        <p>School Administrator</p>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME -->
+        <section class="welcome">
+            <div>
+                <h1>Good Morning, Admin! 👋</h1>
+                <p>Manage your school activities from one place.</p>
+            </div>
+
+            <button class="date-btn">📅 December 14, 2026</button>
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Students</span>
+                    <div class="stat-icon blue">♙</div>
+                </div>
+                <h1>1,250</h1>
+                <p><span class="positive">↑ 12%</span> From last month</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Teachers</span>
+                    <div class="stat-icon purple">♟</div>
+                </div>
+                <h1>85</h1>
+                <p><span class="positive">↑ 5%</span> From last month</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Classes</span>
+                    <div class="stat-icon orange">▤</div>
+                </div>
+                <h1>32</h1>
+                <p>Across all grades</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Attendance Rate</span>
+                    <div class="stat-icon green">✓</div>
+                </div>
+                <h1>94.5%</h1>
+                <p><span class="positive">↑ 2.4%</span> From last month</p>
+            </div>
+
+        </section>
+
+
+        <!-- CONTENT GRID -->
+        <section class="content-grid">
+
+            <!-- STUDENT TABLE -->
+            <div class="panel students-panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Recent Students</h3>
+                        <p>Recently registered students</p>
+                    </div>
+
+                    <a href="#">View All →</a>
+                </div>
+
+                <div class="table-container">
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Student Name</th>
+                                <th>ID</th>
+                                <th>Class</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="student">
+                                        <div class="student-avatar a1">AM</div>
+                                        <span>Ahmed Mohamed</span>
+                                    </div>
+                                </td>
+                                <td>ST001</td>
+                                <td>Grade 10</td>
+                                <td><span class="status active-status">Active</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="student">
+                                        <div class="student-avatar a2">AS</div>
+                                        <span>Amina Said</span>
+                                    </div>
+                                </td>
+                                <td>ST002</td>
+                                <td>Grade 9</td>
+                                <td><span class="status active-status">Active</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="student">
+                                        <div class="student-avatar a3">OH</div>
+                                        <span>Omar Hassan</span>
+                                    </div>
+                                </td>
+                                <td>ST003</td>
+                                <td>Grade 11</td>
+                                <td><span class="status pending-status">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="student">
+                                        <div class="student-avatar a4">FH</div>
+                                        <span>Fatima Hussein</span>
+                                    </div>
+                                </td>
+                                <td>ST004</td>
+                                <td>Grade 12</td>
+                                <td><span class="status active-status">Active</span></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </div>
+
+
+            <!-- ATTENDANCE -->
+            <div class="panel attendance-panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Attendance Overview</h3>
+                        <p>Today's attendance</p>
+                    </div>
+                    <span class="today">Today</span>
+                </div>
+
+                <div class="attendance-circle">
+                    <div class="circle-inner">
+                        <h2>94.5%</h2>
+                        <p>Present</p>
+                    </div>
+                </div>
+
+                <div class="attendance-details">
+                    <div>
+                        <span class="dot green-dot"></span>
+                        <span>Present</span>
+                        <strong>1,181</strong>
+                    </div>
+
+                    <div>
+                        <span class="dot red-dot"></span>
+                        <span>Absent</span>
+                        <strong>69</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM GRID -->
+        <section class="bottom-grid">
+
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Quick Actions</h3>
+                        <p>Frequently used features</p>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <a href="#"> <span>＋</span> Add Student </a>
+                    <a href="#"> <span>♟</span> Add Teacher </a>
+                    <a href="#"> <span>▤</span> Create Class </a>
+                    <a href="#"> <span>✓</span> Take Attendance </a>
+                </div>
+            </div>
+
+
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Recent Activities</h3>
+                        <p>Latest school updates</p>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <div class="activity-icon blue">♙</div>
+                    <div>
+                        <h4>New student registered</h4>
+                        <p>Ahmed Mohamed joined Grade 10</p>
+                        <small>10 minutes ago</small>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <div class="activity-icon purple">♟</div>
+                    <div>
+                        <h4>New teacher added</h4>
+                        <p>Mr. Hassan joined Mathematics</p>
+                        <small>1 hour ago</small>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <div class="activity-icon green">✓</div>
+                    <div>
+                        <h4>Attendance completed</h4>
+                        <p>Grade 10 attendance recorded</p>
+                        <small>2 hours ago</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 SmartSchool Management System. All rights reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
